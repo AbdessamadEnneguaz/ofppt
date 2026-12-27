@@ -1,0 +1,6 @@
+{
+  "name": "Atelier POO",
+  "description": "Guide PDF complet de Programmation Orientée Objet (Java, Python et PHP) avec 42 schémas UML, extraits de code interactifs et 25 exercices corrigés.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
